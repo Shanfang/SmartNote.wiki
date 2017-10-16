@@ -19,17 +19,17 @@ And let SmartNote change the way you organize your personal and professional pro
 
 ## Screenshots
 
-###Login
+### Login
 ![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/login%20in.png)
 
-###Todo
+### Todo
 ![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/todo.png)
 
-###Markdown Note
+### Markdown Note
 ![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/markdown%20note.png)
 
-###Tag
+### Tag
 ![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/tag.png)
 
-###About
+### About
 ![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/about.png)
