@@ -17,4 +17,5 @@ And let SmartNote change the way you organize your personal and professional pro
 - URL notes: generate note from URL automatically.
 - Archive note: view all archived notes.
 
+## Screenshots
 
