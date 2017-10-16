@@ -18,4 +18,18 @@ And let SmartNote change the way you organize your personal and professional pro
 - Archive note: view all archived notes.
 
 ## Screenshots
+
+###Login
 ![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/login%20in.png)
+
+###Todo
+![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/todo.png)
+
+###Markdown Note
+![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/markdown%20note.png)
+
+###Tag
+![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/tag.png)
+
+###About
+![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/about.png)
