@@ -1,4 +1,4 @@
-Welcome to SmartNote Wiki.
+Welcome to SmartNote Wiki. 
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/smart-note/src/assets/icons8-Pen.png)
 
