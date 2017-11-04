@@ -6,7 +6,7 @@ Welcome to SmartNote Wiki.
 SmartNote is a notes app based on Angualr 4, MongoDB and Node.js developed by Group Augo. Organize your life with SmartNote application for your personal and professional projects/notes.
 
 ## Features
-- [ ] Account management: sign in, sign out.
+- Account management: sign in, sign out.
 - Basic notes: Create, Retrieve, Update, Delete
 - URL notes: generate note from URL automatically.
 - Markdown notes: create a markdown note with its title, tag and content.
@@ -21,16 +21,8 @@ SmartNote is a notes app based on Angualr 4, MongoDB and Node.js developed by Gr
 ## Screenshots
 
 ### Login
-![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/login%20in.png)
+![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/1_login.png)
 
-### Todo
-![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/todo.png)
-
-### Markdown Note
-![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/markdown%20note.png)
-
-### Tag
-![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/tag.png)
 
 ### About
-![](https://github.com/Shanfang/SmartNote/blob/master/screenshots/about.png)
+![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/3_about.png)
