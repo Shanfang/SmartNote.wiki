@@ -1,3 +1,3 @@
-#Table of Contents
+Table of Contents
 
-#API Documentations
+API Documentations
