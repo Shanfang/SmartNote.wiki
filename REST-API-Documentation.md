@@ -20,19 +20,19 @@ Method: ```GET```
 ##### Fields
 | Global Element| Description| Type|
 | ------------ | ------------ | ------------ |
-|user_name   |The User who writes the note   | String  |
-|title   | The title of the note  | String  |
-|content   | The content of the note  | String  |
-|tag   | The tag of the note  | Array  |
-|date   | The date when note saved  | Date  |
-|sourceLink   | The URL where the note generates from  | String  |
-|id   | The id of the note  |ObjectId  |
+|user_name   |User who owns the note   | String  |
+|title   | Title of the note  | String  |
+|content   | Content of the note  | String  |
+|tag   | Tag of the note  | Array  |
+|date   | Date when note is saved  | Date  |
+|sourceLink   | URL where the note is generated from  | String  |
+|id   | ID of the note  |ObjectId  |
 
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, return a 500 error code.
-If an unauthorized user detected,  return a 401 code.
-If getting info sucessfully, return a 200 code.
+<br>If an error occurs in the database process, returns error code 500.
+If an unauthorized user is detected,  returns code 401.
+If getting info successfully, returns code 200.
 ##### Response Example
 ```
 {
@@ -70,13 +70,13 @@ Method: ```POST```
 ##### Fields
 | Global Element| Description| Type|
 | ------------ | ------------ | ------------ |
-|user_name   |The User who writes the note   | String  |
-|title   | The title of the note  | String  |
-|content   | The content of the note  | String  |
+|user_name   |User who owns the note   | String  |
+|title   | Title of the note  | String  |
+|content   | Content of the note  | String  |
 #### Response
 ```Status Code: 401, 200```
-<br>If an unauthorized user detected,  return a 401 code.
-If getting info sucessfully, return a 200 code.
+<br>If an unauthorized user is detected,  returns code 401.
+If getting info successfully, returns code 200.
 
 <h2 id="addnotes">Add Notes</h2>
 
@@ -106,18 +106,18 @@ Method: ```POST```
 ##### Fields
 | Global Element| Description| Type|
 | ------------ | ------------ | ------------ |
-|user_name   |The User who writes the note   | String  |
-|title   | The title of the note  | String  |
-|content   | The content of the note  | String  |
-|tag   | The tag of the note  | Array  |
-|date   | The date when note saved  | Date  |
-|sourceLink   | The URL where the note generates from  | String  |
-|id   | The id of the note  |ObjectId  |
+|user_name   |User who owns the note   | String  |
+|title   | Title of the note  | String  |
+|content   | Content of the note  | String  |
+|tag   | Tag of the note  | Array  |
+|date   | Date when note saved  | Date  |
+|sourceLink   | URL where the note is generated from  | String  |
+|id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, return a 500 error code.
-If an unauthorized user detected,  return a 401 code.
-If getting info sucessfully, return a 200 code.
+<br>If an error occurs in the database process, returns error code 500.
+If an unauthorized user is detected,  returns code 401.
+If getting info successfully, returns code 200.
 
 <h2 id="deletenotes">Delete Notes</h2>
 
@@ -139,13 +139,13 @@ Method: ```POST```
 ##### Fields
 | Global Element| Description| Type|
 | ------------ | ------------ | ------------ |
-|user_name   |The User who writes the note   | String  |
-|id   | The id of the note  |ObjectId  |
+|user_name   |User who owns the note   | String  |
+|id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, return a 500 error code.
-If an unauthorized user detected,  return a 401 code.
-If getting info sucessfully, return a 200 code.
+<br>If an error occurs in the database process, return error code 500.
+If an unauthorized user is detected,  return code 401.
+If getting info successfully, return code 200.
 
 <h2 id="modifynotes">Modify Notes</h2>
 
@@ -159,14 +159,14 @@ Method: ```POST```
 ##### Fields
 | Global Element| Description| Type|
 | ------------ | ------------ | ------------ |
-|user_name   |The User who writes the note   | String  |
-|title   | The title of the note  | String  |
-|content   | The content of the note  | String  |
-|tag   | The tag of the note  | Array  |
-|date   | The date when note saved  | Date  |
-|sourceLink   | The URL where the note generates from  | String  |
-|id   | The id of the note  |ObjectId  |
+|user_name   |User who owns the note   | String  |
+|title   | Title of the note  | String  |
+|content   | Content of the note  | String  |
+|tag   | Tag of the note  | Array  |
+|date   | Date when note is saved  | Date  |
+|sourceLink   | URL where the note is generated from  | String  |
+|id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 401, 200```
-<br>If an unauthorized user detected,  return a 401 code.
-If getting info sucessfully, return a 200 code.
+<br>If an unauthorized user is detected,  returns code 401.
+If getting info successfully, return code 200.
