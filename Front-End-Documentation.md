@@ -1,16 +1,50 @@
 ### Login
+
+The default username is software with password cen5035. Unauthorized user or empty username is not allowed to access the note resource.
+
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Login.gif)
+
 ### URL Note
+Select the 'URL Note' section from the left column and start taking notes from URLs. Copy and paste or type the target URL in the input box. Hit the enter key. Take a breath and wait for the magic. A note can be generated automatically from the target URL, it might be a bit slow as we are pulling data from the source URL.
+
+For this type of note, you can save it but can't edit the content since the content is directly fetched from other resources. But you can give it a costumed name and tag. That's the way it works now, we might make it more powerful by enabling editing the note in the future.
+
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/URLNote.gif)
+
 ### Add Markdown Note & Delete Markdown Note
+
+One of the cool features is that making a markdown note is as easy as taking regular notes. Select the 'Add Note' section in the left column, name it and categorize it with whatever tag you like. Then select the format from the tool bar and start note taking. Click the 'Save' button on the upright corner. You note would be saved and stored in the archived notes. You can search for it, edit it, delete it later on. 
+
+Just like deleting files from our computer, you are asked for a confirmation. Give it a try and play with it!
+ 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Add&Delete.gif)
+
 ### Add Tag
+
+The basic functionality of tags is to categorize notes. This makes you a more organized person! Tags can be numbers , words, and emojis. Of course,  you can add new tags, delete tags.
+
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Tag.gif)
+
 ### Check Archive Note, Classification & Modify Note
+
+Clicking the 'Archive' section on the left column, you will see all your archived notes. Double click on the note to open it. As mentioned above, URL note can not be modified. So you can make changes to other types of notes.
+
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Archive&Classify&Modify.gif)
+
 ### Search Note by Title or Tag
+
+As expected, you can search note either by its title or tag. After you input the search entry and hit enter, all matching notes show up. 
+
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Search.gif)
+
 ### About Page
+
+Check out the description of this application by clicking the 'About' section in the left column.
+
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/About.gif)
+
 ### Sign Out
+
+Bingo! That's all for your note taking tour. Sign out by clicking the stack icon, which lies at the bottom of the left column. Then select the 'Log out' button. After that, you will be navigated to the login page. 
+
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Signout.gif)
