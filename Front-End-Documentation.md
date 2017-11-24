@@ -10,5 +10,7 @@
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Archive&Classify&Modify.gif)
 ### Search Note by Title or Tag
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Search.gif)
+### About Page
+![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/About.gif)
 ### Sign Out
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Signout.gif)
