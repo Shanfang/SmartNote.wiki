@@ -1,10 +1,9 @@
 ## Table of Contents
 1. [Development](#develop)
 2. [Deploy](#deploy)
-3. [Add Notes](#addnotes)
-4. [Delete Notes](#deletenotes)
-5. [Modify Notes](#modifynotes)
-
+3. [Build](#build)
+4. [Dependencies](#depend)
+5. [Testing](#test)
 
 <h2 id="develop">Development</h2> 
 
@@ -38,7 +37,12 @@ And to run backend test in the folder /smartnote using
 
 You can deploy the project on your server similar as we do on [SmartNote](http://128.227.246.42:4300).
 
-## Dependencies
+<h2 id="build">Build</h2>
+
+Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `-prod` flag for a production build.
+
+<h2 id="depend">Dependencies</h2>
+
 For markdown directives, you need to install some libraries.
 
 Install SimpleDEM and Highlight for markdown note features.
@@ -46,10 +50,6 @@ Install SimpleDEM and Highlight for markdown note features.
 1. navigate to app root directory(./smart-note), run `npm install simplemde --save` and `npm install angular-highlightjs --save` to install dependencies for markdown functionality.
 
 2. navigate to ./server, run `npm install nodemon --save`
-
-## Build
-
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `-prod` flag for a production build.
 
 ## Running backend tests
 
