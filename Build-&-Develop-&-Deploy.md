@@ -51,16 +51,19 @@ Install SimpleDEM and Highlight for markdown note features.
 
 2. navigate to ./server, run `npm install nodemon --save`
 
-## Running backend tests
+<h2 id="test">Testing</h2>
+
+### Running backend tests
 
 Run `mocha test.js` to execute the backend tests via [Mocha](https://github.com/mochajs/mocha).
 
-## Running unit tests
+### Running unit tests
 
 Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-Before that, you need to install dependencies of karma-coverage, please run `npm install karma karma-coverage --save-dev`.
+Before that, you need to install dependencies of karma-coverage, please run 
+`npm install karma karma-coverage --save-dev`.
 
-## Running end-to-end tests
+### Running end-to-end tests
 
 Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
 Before running the tests make sure you are serving the app via `ng serve`.
