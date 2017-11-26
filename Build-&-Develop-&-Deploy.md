@@ -1,4 +1,12 @@
-## Development 
+## Table of Contents
+1. [Development](#develop)
+2. [Deploy](#deploy)
+3. [Add Notes](#addnotes)
+4. [Delete Notes](#deletenotes)
+5. [Modify Notes](#modifynotes)
+
+
+<h2 id="develop">Development</h2> 
 
 1. Before run our application, you need to install mongodb.
 - Open the Terminal app and type `brew update`.
@@ -26,7 +34,8 @@ Run `npm install` and `npm run dev`.
 And to run backend test in the folder /smartnote using 
 `mocha test.js `.
 
-## Deploy
+<h2 id="deploy">Deploy</h2> 
+
 You can deploy the project on your server similar as we do on [SmartNote](http://128.227.246.42:4300).
 
 ## Dependencies
