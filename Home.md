@@ -8,7 +8,7 @@ Welcome to SmartNote Wiki.
 3. [Screenshots](#screenshot)
 
 <h2 id="intro">Introduction</h2>
-##ee
+
 SmartNote is a notes app based on Angualr 4, MongoDB and Node.js developed by Group Augo. Organize your life with SmartNote application for your personal and professional projects/notes.
 
 <h2 id="features">Features</h2>
