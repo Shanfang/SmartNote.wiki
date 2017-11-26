@@ -26,7 +26,7 @@ SmartNote is a notes app based on Angualr 4, MongoDB and Node.js developed by Gr
 - Search notes: search note by keyword or tag.
 
 <h2 id="screenshot">Screenshots</h2>
-##ee
+
 ### Login
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/1_login.png)
 
