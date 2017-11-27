@@ -11,6 +11,8 @@
 <h2 id="login">Login</h2>
 
 We provide a default account with username `software` and password `cen5035`. 
+1. Input `software` and `cen5035` to textboxs for log in.
+2. Press <kbd>...</kbd>
 Unauthorized accounts or empty username/password are not allowed to access the note resource with hint `Incorrect account or password`.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Login.gif)
@@ -70,7 +72,7 @@ Check out the description of this application by clicking the 'About' section in
 
 Bingo! That's all for your note taking tour. Now it is time for logging out.
 1. Click the stack icon lies at the bottom of the left column. 
-2. Then press the <kbd>Sign Out</kbd' button. 
+2. Then press the <kbd>Sign Out</kbd>. 
 
 After that, you will be navigated to the login page. 
 
