@@ -16,12 +16,7 @@
 <h2 id="sss">Connect to Server</h2> 
 
 1. Go to folder server by `cd server/` and run `npm install` and `npm run dev`.
-
-[nodemon] 1.12.1
-[nodemon] to restart at any time, enter `rs`
-[nodemon] watching: *.*
-[nodemon] starting `babel-node ./src/app.js`
-koa deprecated Support for generators will be removed in v3. See the documentation for examples of how to convert old middleware https://github.com/koajs/koa/blob/master/docs/migration.md src/app.js:41:5
-Listening port3002
-Environment variablesundefined
-mongodb://localhost:27017/microDev sucessfully connected
+2. Successfully connection shows
+`Listening port3002`
+`Environment variablesundefined`
+`mongodb://localhost:27017/microDev sucessfully connected`
