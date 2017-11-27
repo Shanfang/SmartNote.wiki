@@ -11,7 +11,7 @@
 <h2 id="login">Login</h2>
 
 We provide a default account with username `software` and password `cen5035`. 
-Unauthorized accounts or empty username/password are not allowed to access the note resource.
+Unauthorized accounts or empty username/password are not allowed to access the note resource with hite `Incorrect account or password`.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Login.gif)
 
