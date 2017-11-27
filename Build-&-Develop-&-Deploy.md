@@ -13,12 +13,12 @@
 - After downloading Mongo, create the “db” directory. This is where the Mongo data files will live. You can create the directory in the default location by running `mkdir -p /data/db`
 - Make sure that the /data/db directory has the right permissions by running ``sudo chown -R `id -un` /data/db``.
 
-2. Run `mongod` in the terminal to start the the Mongo daemon, this step starts the Mongo serever.
+2. Run `mongod` in the terminal to start the the Mongo daemon, this step starts the Mongo server.
 
 3. Before starting the application, you need to install some dependencies. Please reference the next section for details.
 Run `npm run start` to start the application. Navigate to `http://localhost:4300/`. The app will automatically reload if you change any of the source files.
 
-4. For Server part, go to folder server by `cd server/`.
+4. For Server part, go to folder `./server` by `cd server/`.
 Run `npm install` and `npm run dev`.
 
 5. Exit mongo service:
@@ -49,7 +49,7 @@ Install SimpleDEM and Highlight for markdown note features.
 
 1. navigate to app root directory(./smart-note), run `npm install simplemde --save` and `npm install angular-highlightjs --save` to install dependencies for markdown functionality.
 
-2. navigate to ./server, run `npm install nodemon --save`
+2. navigate to directory `./server`, run `npm install nodemon --save`
 
 <h2 id="test">Testing</h2>
 
