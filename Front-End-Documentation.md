@@ -68,6 +68,10 @@ Check out the description of this application by clicking the 'About' section in
 
 <h2 id="signout">Sign Out</h2>
 
-Bingo! That's all for your note taking tour. Sign out by clicking the stack icon, which lies at the bottom of the left column. Then select the 'Log out' button. After that, you will be navigated to the login page. 
+Bingo! That's all for your note taking tour. Now it is time for logging out.
+1. Click the stack icon lies at the bottom of the left column. 
+2. Then press the <kbd>Sign Out</kbd' button. 
+
+After that, you will be navigated to the login page. 
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Signout.gif)
