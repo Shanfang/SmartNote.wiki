@@ -1,27 +1,20 @@
-Database Structure.
-
-MongoDB Installation & Start.
-
-Connect to server.
-
 ## Table of Contents
-1. [Development](#develop)
-2. [Deploy](#deploy)
-3. [Build](#build)
-4. [Dependencies](#depend)
-5. [Testing](#test)
+1. [Database Structure](#s)
+2. [MongoDB Installation & Start](#ss)
+3. [Connect to Server](#sss)
 
-<h2 id="develop">Development</h2> 
+<h2 id="ss">MongoDB Installation & Start</h2> 
 
-1. Install MongoDB using commands `brew update` and `brew install mongodb`.
-2. First setting up, create the “db” directory. This is where the Mongo data files will live. You can create the directory in the default location by running `mkdir -p /data/db`
-3. Make sure that the /data/db directory has the right permissions by running ``sudo chown -R `id -un` /data/db``.
-4. **Start Database**: run `mongod` in the terminal to start the the Mongo daemon, this step starts the Mongo serever.
-
-
-4. For Server part, go to folder server by `cd server/`.
-Run `npm install` and `npm run dev`.
-
-5. Exit mongo service:
+1. **Install MongoDB**: run commands `brew update` and `brew install mongodb`.
+2. **First Setting Up**: run `mkdir -p /data/db` to create a folder in the default location where the Mongo data files will be stored.
+3. **Permission Setting**: run ``sudo chown -R `id -un` /data/db`` to make sure that the /data/db directory has the right permissions.
+4. **Start Database**: run `mongod` in the terminal to start the Mongo daemon, this step starts the Mongo serever.
+5. **Exit mongo service**:
 - To exit the Mongo shell run `quit()`
 - to quit the Mongo daemon, hit `ctrl-c`.
+
+<h2 id="sss">Connect to Server</h2> 
+
+1. Go to folder server by `cd server/` and run `npm install` and `npm run dev`.
+
+5.
