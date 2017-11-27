@@ -11,13 +11,13 @@
 <h2 id="login">Login</h2>
 
 We provide a default account with username `software` and password `cen5035`. 
-Unauthorized accounts or empty username/password are not allowed to access the note resource with hite `Incorrect account or password`.
+Unauthorized accounts or empty username/password are not allowed to access the note resource with hint `Incorrect account or password`.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Login.gif)
 
 <h2 id="url">Generate URL Note</h2>
 
-1. Select the 'URL Note' section from the left column and start taking notes from URLs. 
+1. Select the `URL Note` section from the left column and start taking notes from URLs. 
 2. Copy and paste or type the target URL in the input box. 
 3. Press <kbd>Enter</kbd>. 
 4. Take a breath and wait for the magic. A note will be generated automatically from the target URL, it might be a bit slow as we are pulling data from the source URL.
@@ -28,7 +28,11 @@ For this type of note, you can save it but can't edit the content since the cont
 
 <h2 id="add&delete">Add/Delete Markdown Note</h2>
 
-One of the cool features is that making a markdown note is as easy as taking regular notes. Select the 'Add Note' section in the left column, name it and categorize it with whatever tag you like. Then select the format from the tool bar and start note taking. Click the 'Save' button on the upright corner. You note would be saved and stored in the archived notes. You can search for it, edit it, delete it later on. 
+One of the cool features is that making a markdown note is as easy as taking regular markdown notes. 
+1. Select the `Add Note` section in the left column.
+2. Input note `title` and select `tag` with whatever you like. 
+3. Start taking note in markdown style and select the format from the tool bar. 
+4. Click the <kbd>Save</kbd> button on the upright corner. You note would be saved and stored in the archived notes. You can search for it, edit it, delete it later on. 
 
 Just like deleting files from our computer, you are asked for a confirmation. Give it a try and play with it!
  
