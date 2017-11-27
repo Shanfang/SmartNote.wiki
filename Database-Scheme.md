@@ -17,6 +17,6 @@
 
 1. Go to folder server by `cd server/` and run `npm install` and `npm run dev`.
 2. Successfully connection shows
-`Listening port3002`
-`Environment variablesundefined`
-`mongodb://localhost:27017/microDev sucessfully connected`
+> Listening port3002
+> Environment variablesundefined
+> mongodb://localhost:27017/microDev sucessfully connected
