@@ -382,7 +382,7 @@ If getting info successfully, returns code 200.
 }
 ```
 
-<h2 id="888">Check</h2>
+<h2 id="888">Check Archived Notes (Classification)</h2>
 
 #### Target URL
 ```
