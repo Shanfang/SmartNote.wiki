@@ -4,12 +4,9 @@
 3. [Connect to Server](#sss)
 
 <h2 id="s">Database Structure</h2> 
-module.exports = {
-  env: 'development', //ENVIRONMENT NAME
-  port: 3002,         //SERVER PORT NUMBER
-  mongodb_url: 'mongodb://localhost:27017/microDev',    //DATABASE Address
-}
+
 DATABASE Address: `mongodb://localhost:27017/microDev`.
+Listening Port: `3002`.
 
 
 <h2 id="ss">MongoDB Installation & Start</h2> 
