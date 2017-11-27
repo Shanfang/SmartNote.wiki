@@ -1,7 +1,7 @@
 ## Table of Contents
 1. [Get Notes](#getnotes)
-2. [Generate Notes](#generatenotes)
-3. [Add Notes](#addnotes)
+2. [Generate URL Notes](#generatenotes)
+3. [Add Markdown Notes](#addnotes)
 4. [Delete Notes](#deletenotes)
 5. [Modify Notes](#modifynotes)
 6. [View Notes](#666)
@@ -37,7 +37,7 @@ If getting info successfully, returns code 200.
 ##### **Content:**
 ```
 {
-    "message": "Note tag is empty"
+    "message": "Note tag is empty."
 }
 ```
 ##### **Code:** 401 User Not Found
@@ -66,7 +66,7 @@ If getting info successfully, returns code 200.
 }
 ```
 
-<h2 id="generatenotes">Generate Notes</h2>
+<h2 id="generatenotes">Generate URL Notes</h2>
 
 #### Target URL
 ```
@@ -104,7 +104,7 @@ Method: ```POST```
 }
 ```
 
-<h2 id="addnotes">Add Notes</h2>
+<h2 id="addnotes">Add Markdown Notes</h2>
 
 #### Target URL
 ```
