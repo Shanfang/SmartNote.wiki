@@ -4,7 +4,10 @@
 3. [Add Notes](#addnotes)
 4. [Delete Notes](#deletenotes)
 5. [Modify Notes](#modifynotes)
-
+6. [View Notes](#666)
+7. [Add tag](#777)
+8. [Delete Notes](#888)
+9. [Modify Notes](#999)
 
 <h2 id="getnotes">Get Notes</h2>
 
