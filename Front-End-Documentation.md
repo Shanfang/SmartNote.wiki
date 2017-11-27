@@ -65,7 +65,8 @@ As expected, you can search note either by its title or tag. After you input the
 
 <h2 id="about">About</h2>
 
-Check out the description of this application by clicking the 'About' section in the left column.
+Want to know more about this application or our team? Check information on `About` page.
+1. Click the `About` section in the left column.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/About.gif)
 
