@@ -23,7 +23,7 @@ Run `npm install` and `npm run dev`.
 
 5. Exit mongo service:
 - To exit the Mongo shell run `quit()`
-- to quit the Mongo daemon, hit `ctrl-c`.
+- to quit the Mongo daemon, press <kbd>`ctrl-c`</kbd>.
 
 6. Backend Testing:
 - To install Mocha and Chai using 
