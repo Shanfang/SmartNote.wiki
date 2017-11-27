@@ -40,6 +40,10 @@ Just like deleting files from our computer, you are asked for a confirmation. Gi
 
 <h2 id="tag">Add Tag</h2>
 
+1. Select the `Tag` section from the left column and start adding tag 
+2. Input tag information with text or emoji. 
+3. Press <kbd>Enter</kbd> to add tag to the tag list. 
+
 The basic functionality of tags is to categorize notes. This makes you a more organized person! Tags can be numbers, words, and emojis. Of course,  you can add new tags, delete tags.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Tag.gif)
