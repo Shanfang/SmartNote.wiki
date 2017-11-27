@@ -60,6 +60,9 @@ Clicking the 'Archive' section on the left column, you will see all your archive
 <h2 id="search">Search Note</h2>
 
 As expected, you can search note either by its title or tag. After you input the search entry and hit enter, all matching notes show up. 
+1. Select the `Search` section from the left column and start searching. 
+2. Input keyword of note `title` or `tag` in the input box. 
+3. Press <kbd>Enter</kbd> to see search results. 
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Search.gif)
 
