@@ -12,7 +12,8 @@
 
 We provide a default account with username `software` and password `cen5035`. 
 1. Input `software` and `cen5035` to textboxs for log in.
-2. Press <kbd>...</kbd>
+2. Press <kbd>Login</kbd> button.
+
 Unauthorized accounts or empty username/password are not allowed to access the note resource with hint `Incorrect account or password`.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Login.gif)
