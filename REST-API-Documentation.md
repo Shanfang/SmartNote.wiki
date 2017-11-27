@@ -74,8 +74,7 @@ serverURL:serverPort/api/generateNote
 ```
 #### Request
 Method: ```POST```
-
-##### Fields
+#### Fields
 | Global Element| Description| Type|
 | ------------ | ------------ | ------------ |
 |user_name   |User who owns the note   | String  |
@@ -85,8 +84,28 @@ Method: ```POST```
 |date   | Date when note is saved  | Date  |
 |sourceLink   | URL where the note is generated from  | String  |
 |id   | ID of the note  |ObjectId  |
-
-##### Example
+#### Response
+```Status Code: 500, 401, 200```
+<br>If an error occurs in the database process, returns error code 500.
+If an unauthorized user is detected,  returns code 401.
+If getting info successfully, returns code 200.
+#### Response Example
+##### **Code:** 500 Bad Request
+##### **Content:**
+```
+{
+    "message": "Note tag is empty."
+}
+```
+##### **Code:** 401 User Not Found
+##### **Content:**
+```
+{
+    "message": "Unauthorized user."
+}
+```
+##### **Code:** 200 OK
+##### **Content:**
 ```
 {
 "title": ""How To Start a Blog in 2017",
@@ -112,11 +131,41 @@ serverURL:serverPort/api/addNote
 ```
 #### Request
 Method: ```POST```
-##### Example
+#### Fields
+| Global Element| Description| Type|
+| ------------ | ------------ | ------------ |
+|user_name   |User who owns the note   | String  |
+|title   | Title of the note  | String  |
+|content   | Content of the note  | String  |
+|tag   | Tag of the note  | Array  |
+|date   | Date when note saved  | Date  |
+|id   | ID of the note  |ObjectId  |
+#### Response
+```Status Code: 500, 401, 200```
+<br>If an error occurs in the database process, returns error code 500.
+If an unauthorized user is detected,  returns code 401.
+If getting info successfully, returns code 200.
+#### Response Example
+##### **Code:** 500 Bad Request
+##### **Content:**
 ```
 {
-"title": "How To Start a Blog in 2017",
-"content":"This is content!!!"
+    "message": "Note tag is empty."
+}
+```
+##### **Code:** 401 User Not Found
+##### **Content:**
+```
+{
+    "message": "Unauthorized user."
+}
+```
+##### **Code:** 200 OK
+##### **Content:**
+```
+{
+"title": ""How To Start a Blog in 2017",
+"content":"This is content!!!",
 "date":"2017-11-07T00:43:21.919Z",
 "sourceLink":"https://www.bloggingbasics101.com/how-do-i-start-a-blog/",
 "user_name":"software",
@@ -129,21 +178,6 @@ Method: ```POST```
 "_id": "ObjectId"
 }
 ```
-##### Fields
-| Global Element| Description| Type|
-| ------------ | ------------ | ------------ |
-|user_name   |User who owns the note   | String  |
-|title   | Title of the note  | String  |
-|content   | Content of the note  | String  |
-|tag   | Tag of the note  | Array  |
-|date   | Date when note saved  | Date  |
-|sourceLink   | URL where the note is generated from  | String  |
-|id   | ID of the note  |ObjectId  |
-#### Response
-```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, returns error code 500.
-If an unauthorized user is detected,  returns code 401.
-If getting info successfully, returns code 200.
 
 <h2 id="deletenotes">Delete Notes</h2>
 
@@ -152,16 +186,7 @@ If getting info successfully, returns code 200.
 serverURL:serverPort/api/deleteNote
 ```
 #### Request
-
 Method: ```POST```
-
-##### Example
-```
-{
-	"username": "software",
-	"_id": "ObjectId("5a010228a61a9116f300fa08")"
-}
-```
 ##### Fields
 | Global Element| Description| Type|
 | ------------ | ------------ | ------------ |
@@ -169,9 +194,32 @@ Method: ```POST```
 |id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, return error code 500.
-If an unauthorized user is detected,  return code 401.
-If getting info successfully, return code 200.
+<br>If an error occurs in the database process, returns error code 500.
+If an unauthorized user is detected,  returns code 401.
+If getting info successfully, returns code 200.
+#### Response Example
+##### **Code:** 500 Bad Request
+##### **Content:**
+```
+{
+    "message": "Note ID is empty."
+}
+```
+##### **Code:** 401 User Not Found
+##### **Content:**
+```
+{
+    "message": "Unauthorized user."
+}
+```
+##### **Code:** 200 OK
+##### **Content:**
+```
+{
+	"username": "software",
+	"_id": "ObjectId("5a010228a61a9116f300fa08")"
+}
+```
 
 <h2 id="modifynotes">Modify Notes</h2>
 
