@@ -9,8 +9,8 @@
 
 1. Before run our application, you need to install mongodb.
 - Open the Terminal app and type `brew update`.
-- After updating Homebrew `brew install mongodb`
-- After downloading Mongo, create the “db” directory. This is where the Mongo data files will live. You can create the directory in the default location by running `mkdir -p /data/db`
+- After updating Homebrew `brew install mongodb`.
+- After downloading Mongo, create the “db” directory. This is where the Mongo data files will live. You can create the directory in the default location by running `mkdir -p /data/db`.
 - Make sure that the /data/db directory has the right permissions by running ``sudo chown -R `id -un` /data/db``.
 
 2. Run `mongod` in the terminal to start the the Mongo daemon, this step starts the Mongo server.
@@ -22,8 +22,8 @@ Run `npm run start` to start the application. Navigate to `http://localhost:4300
 Run `npm install` and `npm run dev`.
 
 5. Exit mongo service:
-- To exit the Mongo shell run `quit()`
-- to quit the Mongo daemon, press <kbd>Ctrl + C</kbd>.
+- To exit the Mongo shell run `quit()`.
+- To quit the Mongo daemon, press <kbd>Ctrl + C</kbd>.
 
 6. Backend Testing:
 - To install Mocha and Chai using 
@@ -49,7 +49,7 @@ Install SimpleDEM and Highlight for markdown note features.
 
 1. navigate to app root directory(./smart-note), run `npm install simplemde --save` and `npm install angular-highlightjs --save` to install dependencies for markdown functionality.
 
-2. navigate to directory `./server`, run `npm install nodemon --save`
+2. navigate to directory `./server`, run `npm install nodemon --save`.
 
 <h2 id="test">Testing</h2>
 
