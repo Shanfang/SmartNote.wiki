@@ -3,7 +3,7 @@
 2. [Generate URL Note](#url)
 3. [Add/Delete Markdown Note](#add&delete)
 4. [Add Tag](#tag)
-5. [Archive Note(Classify) & Modift Note](#modify)
+5. [Archive Note(Classify), View Note & Modify Note](#modify)
 6. [Search Note](#search)
 7. [About](#about)
 8. [Signout](#signout)
@@ -30,16 +30,15 @@ Just like deleting files from our computer, you are asked for a confirmation. Gi
  
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Add&Delete.gif)
 
-
 <h2 id="tag">Add Tag</h2>
 
-The basic functionality of tags is to categorize notes. This makes you a more organized person! Tags can be numbers , words, and emojis. Of course,  you can add new tags, delete tags.
+The basic functionality of tags is to categorize notes. This makes you a more organized person! Tags can be numbers, words, and emojis. Of course,  you can add new tags, delete tags.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Tag.gif)
 
-<h2 id="modift">Archive Note(Classify) & Modift Note</h2>
+<h2 id="modify">Archive Note(Classify), View Note & Modify Note</h2>
 
-Clicking the 'Archive' section on the left column, you will see all your archived notes. Double click on the note to open it. As mentioned above, URL note can not be modified. So you can make changes to other types of notes.
+Clicking the 'Archive' section on the left column, you will see all your archived notes. Double click on the note to open it. As mentioned above, URL note cannot be modified. So you can make changes to other types of notes.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Archive&Classify&Modify.gif)
 
