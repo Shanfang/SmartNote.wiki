@@ -54,6 +54,12 @@ The basic functionality of tags is to categorize notes. This makes you a more or
 <h2 id="modify">Archive Note(Classify), View Note & Modify Note</h2>
 
 Clicking the 'Archive' section on the left column, you will see all your archived notes. Double click on the note to open it. As mentioned above, URL note cannot be modified. So you can make changes to other types of notes.
+1. **Check Archived Notes** by clicking the `Archive` section from the left column.
+2. The initial archive section would show all notes.
+3. Select `tag` on the upper tag column to see interested notes **classified** by tag.
+4. **View Note** by double-clicking the white space around <kbd>Note Title</kbd>. 
+5. In View Note page, click <kbd>Modify</kbd> button to **modify note** and then press <kbd>Save</kbd>.
+6. In View Note page, click <kbd>Delete</kbd> button to **delete note** and then confirm your operation.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Archive&Classify&Modify.gif)
 
