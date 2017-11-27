@@ -9,7 +9,16 @@ DATABASE Address: `mongodb://localhost:27017/microDev`.
 
 Listening Port: `3002`.
 
-
+##### Fields
+| Global Element| Description| Type|
+| ------------ | ------------ | ------------ |
+|user_name   |User who owns the note   | String  |
+|title   | Title of the note  | String  |
+|content   | Content of the note  | String  |
+|tag   | Tag of the note  | Array  |
+|date   | Date when note is saved  | Date  |
+|sourceLink   | URL where the note is generated from  | String  |
+|id   | ID of the note  |ObjectId  |
 <h2 id="ss">MongoDB Installation & Start</h2> 
 
 1. **Install MongoDB**: run commands `brew update` and `brew install mongodb`.
