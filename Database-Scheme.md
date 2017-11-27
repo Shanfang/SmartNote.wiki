@@ -11,7 +11,7 @@
 4. **Start Database**: run `mongod` in the terminal to start the Mongo daemon, this step starts the Mongo serever.
 5. **Exit mongo service**:
 - To exit the Mongo shell run `quit()`
-- to quit the Mongo daemon, hit `ctrl-c`.
+- to quit the Mongo daemon, press <kbd>Ctrl + C</kbd>.
 
 <h2 id="sss">Connect to Server</h2> 
 
