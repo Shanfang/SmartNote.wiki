@@ -1,9 +1,12 @@
 ## Table of Contents
 1. [Login](#login)
 2. [Generate URL Note](#url)
-3. [Add/Delete Markdown Notes](#add&delete)
+3. [Add/Delete Markdown Note](#add&delete)
 4. [Add Tag](#tag)
 5. [Archive Note(Classify) & Modift Note](#modify)
+6. [Search Note](#search)
+7. [About](#about)
+8. [Signout](#signout)
 
 <h2 id="login">Login</h2>
 
@@ -19,7 +22,7 @@ For this type of note, you can save it but can't edit the content since the cont
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/URLNote.gif)
 
-### Add Markdown Note & Delete Markdown Note
+<h2 id="add&delete">Add/Delete Markdown Note</h2>
 
 One of the cool features is that making a markdown note is as easy as taking regular notes. Select the 'Add Note' section in the left column, name it and categorize it with whatever tag you like. Then select the format from the tool bar and start note taking. Click the 'Save' button on the upright corner. You note would be saved and stored in the archived notes. You can search for it, edit it, delete it later on. 
 
@@ -27,31 +30,32 @@ Just like deleting files from our computer, you are asked for a confirmation. Gi
  
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Add&Delete.gif)
 
-### Add Tag
+
+<h2 id="tag">Add Tag</h2>
 
 The basic functionality of tags is to categorize notes. This makes you a more organized person! Tags can be numbers , words, and emojis. Of course,  you can add new tags, delete tags.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Tag.gif)
 
-### Check Archive Note, Classification & Modify Note
+<h2 id="modift">Archive Note(Classify) & Modift Note</h2>
 
 Clicking the 'Archive' section on the left column, you will see all your archived notes. Double click on the note to open it. As mentioned above, URL note can not be modified. So you can make changes to other types of notes.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Archive&Classify&Modify.gif)
 
-### Search Note by Title or Tag
+<h2 id="search">Search Note</h2>
 
 As expected, you can search note either by its title or tag. After you input the search entry and hit enter, all matching notes show up. 
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/Search.gif)
 
-### About Page
+<h2 id="about">About</h2>
 
 Check out the description of this application by clicking the 'About' section in the left column.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/About.gif)
 
-### Sign Out
+<h2 id="signout">Sign Out</h2>
 
 Bingo! That's all for your note taking tour. Sign out by clicking the stack icon, which lies at the bottom of the left column. Then select the 'Log out' button. After that, you will be navigated to the login page. 
 
