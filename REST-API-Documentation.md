@@ -29,9 +29,9 @@ Method: ```GET```
 |id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, returns error code 500.
-If an unauthorized user is detected,  returns code 401.
-If getting info successfully, returns code 200.
+<br>If an error occurs in the database process, return error code 500.
+<br>If an unauthorized user is detected,  return code 401.
+<br>If getting info successfully, return code 200.
 #### Response Example
 ##### **Code:** 500 Bad Request
 ##### **Content:**
@@ -86,9 +86,9 @@ Method: ```POST```
 |id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, returns error code 500.
-If an unauthorized user is detected,  returns code 401.
-If getting info successfully, returns code 200.
+<br>If an error occurs in the database process, return error code 500.
+<br>If an unauthorized user is detected, return code 401.
+<br>If getting info successfully, return code 200.
 #### Response Example
 ##### **Code:** 500 Bad Request
 ##### **Content:**
@@ -142,9 +142,9 @@ Method: ```POST```
 |id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, returns error code 500.
-If an unauthorized user is detected,  returns code 401.
-If getting info successfully, returns code 200.
+<br>If an error occurs in the database process, return error code 500.
+<br>If an unauthorized user is detected, return code 401.
+<br>If getting info successfully, return code 200.
 #### Response Example
 ##### **Code:** 500 Bad Request
 ##### **Content:**
@@ -194,9 +194,9 @@ Method: ```POST```
 |id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, returns error code 500.
-If an unauthorized user is detected,  returns code 401.
-If getting info successfully, returns code 200.
+<br>If an error occurs in the database process, return error code 500.
+<br>If an unauthorized user is detected, return code 401.
+<br>If getting info successfully, return code 200.
 #### Response Example
 ##### **Code:** 500 Bad Request
 ##### **Content:**
@@ -241,9 +241,9 @@ Method: ```POST```
 |id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, returns error code 500.
-If an unauthorized user is detected,  returns code 401.
-If getting info successfully, returns code 200.
+<br>If an error occurs in the database process, return error code 500.
+<br>If an unauthorized user is detected, return code 401.
+<br>If getting info successfully, return code 200.
 #### Response Example
 ##### **Code:** 500 Bad Request
 ##### **Content:**
@@ -298,9 +298,9 @@ Method: ```GET```
 |id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, returns error code 500.
-If an unauthorized user is detected,  returns code 401.
-If getting info successfully, returns code 200.
+<br>If an error occurs in the database process, return error code 500.
+<br>If an unauthorized user is detected, return code 401.
+<br>If getting info successfully, return code 200.
 #### Response Example
 ##### **Code:** 500 Bad Request
 ##### **Content:**
@@ -350,9 +350,9 @@ Method: ```POST```
 |tag   | Tag of the note  | Array  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, returns error code 500.
-If an unauthorized user is detected,  returns code 401.
-If getting info successfully, returns code 200.
+<br>If an error occurs in the database process, return error code 500.
+<br>If an unauthorized user is detected, return code 401.
+<br>If getting info successfully, return code 200.
 #### Response Example
 ##### **Code:** 500 Bad Request
 ##### **Content:**
@@ -402,9 +402,9 @@ Method: ```POST```
 |id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, returns error code 500.
-If an unauthorized user is detected,  returns code 401.
-If getting info successfully, returns code 200.
+<br>If an error occurs in the database process, return error code 500.
+<br>If an unauthorized user is detected, return code 401.
+<br>If getting info successfully, return code 200.
 #### Response Example
 ##### **Code:** 500 Bad Request
 ##### **Content:**
@@ -459,9 +459,9 @@ Method: ```POST```
 |id   | ID of the note  |ObjectId  |
 #### Response
 ```Status Code: 500, 401, 200```
-<br>If an error occurs in the database process, returns error code 500.
-If an unauthorized user is detected,  returns code 401.
-If getting info successfully, returns code 200.
+<br>If an error occurs in the database process, return error code 500.
+<br>If an unauthorized user is detected, return code 401.
+<br>If getting info successfully, return code 200.
 #### Response Example
 ##### **Code:** 500 Bad Request
 ##### **Content:**
