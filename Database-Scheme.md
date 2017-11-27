@@ -3,6 +3,13 @@
 2. [MongoDB Installation & Start](#ss)
 3. [Connect to Server](#sss)
 
+<h2 id="s">Database Structure</h2> 
+module.exports = {
+  env: 'development', //ENVIRONMENT NAME
+  port: 3002,         //SERVER PORT NUMBER
+  mongodb_url: 'mongodb://localhost:27017/microDev',    //DATABASE Address
+}
+
 <h2 id="ss">MongoDB Installation & Start</h2> 
 
 1. **Install MongoDB**: run commands `brew update` and `brew install mongodb`.
