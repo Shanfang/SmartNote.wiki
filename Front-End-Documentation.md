@@ -17,10 +17,12 @@ Unauthorized accounts or empty username/password are not allowed to access the n
 
 <h2 id="url">Generate URL Note</h2>
 
-[] Select the 'URL Note' section from the left column and start taking notes from URLs. 
-Copy and paste or type the target URL in the input box. Hit the enter key. Take a breath and wait for the magic. A note can be generated automatically from the target URL, it might be a bit slow as we are pulling data from the source URL.
+1. Select the 'URL Note' section from the left column and start taking notes from URLs. 
+2. Copy and paste or type the target URL in the input box. 
+3. Press <kbd>Enter</kbd>. 
+4. Take a breath and wait for the magic. A note will be generated automatically from the target URL, it might be a bit slow as we are pulling data from the source URL.
 
-For this type of note, you can save it but can't edit the content since the content is directly fetched from other resources. But you can give it a costumed name and tag. That's the way it works now, we might make it more powerful by enabling editing the note in the future.
+For this type of note, you can save it but can't edit the content since the content is directly fetched from other resources. But you can give it a costumed note `title` and `tag`. That's the way it works now, we might make it more powerful by enabling editing the note in the future.
 
 ![](https://github.com/Shanfang/SmartNote/blob/master/Screenshots/URLNote.gif)
 
