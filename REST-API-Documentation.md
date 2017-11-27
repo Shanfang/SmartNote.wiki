@@ -33,6 +33,20 @@ Method: ```GET```
 If an unauthorized user is detected,  returns code 401.
 If getting info successfully, returns code 200.
 #### Response Example
+##### **Code:** 500 Bad Request
+##### **Content:**
+```
+{
+    "message": "Note tag is empty"
+}
+```
+##### **Code:** 401 User Not Found
+##### **Content:**
+```
+{
+    "message": "Unauthorized user."
+}
+```
 ##### **Code:** 200 OK
 ##### **Content:**
 ```
