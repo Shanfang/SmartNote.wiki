@@ -36,6 +36,7 @@ Method: ```GET```
 <br>If an error occurs in the database process, returns error code 500.
 If an unauthorized user is detected,  returns code 401.
 If getting info successfully, returns code 200.
+
 ##### Response Example
 ```
 {
@@ -53,7 +54,6 @@ If getting info successfully, returns code 200.
 "_id": "ObjectId"
 }
 ```
-
 <h2 id="generatenotes">Generate Notes</h2>
 
 #### Target URL
@@ -62,6 +62,18 @@ serverURL:serverPort/api/generateNote
 ```
 #### Request
 Method: ```POST```
+
+##### Fields
+| Global Element| Description| Type|
+| ------------ | ------------ | ------------ |
+|user_name   |User who owns the note   | String  |
+|title   | Title of the note  | String  |
+|content   | Content of the note  | String  |
+|tag   | Tag of the note  | Array  |
+|date   | Date when note is saved  | Date  |
+|sourceLink   | URL where the note is generated from  | String  |
+|id   | ID of the note  |ObjectId  |
+
 ##### Example
 ```
 {
@@ -79,16 +91,6 @@ Method: ```POST```
 "_id": "ObjectId"
 }
 ```
-##### Fields
-| Global Element| Description| Type|
-| ------------ | ------------ | ------------ |
-|user_name   |User who owns the note   | String  |
-|title   | Title of the note  | String  |
-|content   | Content of the note  | String  |
-|tag   | Tag of the note  | Array  |
-|date   | Date when note is saved  | Date  |
-|sourceLink   | URL where the note is generated from  | String  |
-|id   | ID of the note  |ObjectId  |
 
 <h2 id="addnotes">Add Notes</h2>
 
