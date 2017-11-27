@@ -381,3 +381,117 @@ If getting info successfully, returns code 200.
 		 ],
 }
 ```
+
+<h2 id="888">Check</h2>
+
+#### Target URL
+```
+serverURL:serverPort/api/archive
+```
+#### Request
+Method: ```POST```
+#### Fields
+| Global Element| Description| Type|
+| ------------ | ------------ | ------------ |
+|user_name   |User who owns the note   | String  |
+|title   | Title of the note  | String  |
+|content   | Content of the note  | String  |
+|tag   | Tag of the note  | Array  |
+|date   | Date when note is saved  | Date  |
+|sourceLink   | URL where the note is generated from  | String  |
+|id   | ID of the note  |ObjectId  |
+#### Response
+```Status Code: 500, 401, 200```
+<br>If an error occurs in the database process, returns error code 500.
+If an unauthorized user is detected,  returns code 401.
+If getting info successfully, returns code 200.
+#### Response Example
+##### **Code:** 500 Bad Request
+##### **Content:**
+```
+{
+    "message": "Note tag is empty."
+}
+```
+##### **Code:** 401 User Not Found
+##### **Content:**
+```
+{
+    "message": "Unauthorized user."
+}
+```
+##### **Code:** 200 OK
+##### **Content:**
+```
+{
+"title": ""How To Start a Blog in 2017",
+"content":"This is content!!!",
+"date":"2017-11-07T00:43:21.919Z",
+"sourceLink":"https://www.bloggingbasics101.com/how-do-i-start-a-blog/",
+"user_name":"software",
+"tag": [
+			{
+			"user_name":"software",
+			"name":"angular"
+			}
+		 ],
+"id": "ObjectId"
+}
+```
+
+<h2 id="999">Search Notes</h2>
+
+#### Target URL
+```
+serverURL:serverPort/api/search
+```
+#### Request
+Method: ```POST```
+#### Fields
+| Global Element| Description| Type|
+| ------------ | ------------ | ------------ |
+|user_name   |User who owns the note   | String  |
+|title   | Title of the note  | String  |
+|content   | Content of the note  | String  |
+|tag   | Tag of the note  | Array  |
+|date   | Date when note is saved  | Date  |
+|sourceLink   | URL where the note is generated from  | String  |
+|id   | ID of the note  |ObjectId  |
+#### Response
+```Status Code: 500, 401, 200```
+<br>If an error occurs in the database process, returns error code 500.
+If an unauthorized user is detected,  returns code 401.
+If getting info successfully, returns code 200.
+#### Response Example
+##### **Code:** 500 Bad Request
+##### **Content:**
+```
+{
+    "message": "Note tag is empty."
+}
+```
+##### **Code:** 401 User Not Found
+##### **Content:**
+```
+{
+    "message": "Unauthorized user."
+}
+```
+##### **Code:** 200 OK
+##### **Content:**
+```
+{
+"title": ""How To Start a Blog in 2017",
+"content":"This is content!!!",
+"date":"2017-11-07T00:43:21.919Z",
+"sourceLink":"https://www.bloggingbasics101.com/how-do-i-start-a-blog/",
+"user_name":"software",
+"tag": [
+			{
+			"user_name":"software",
+			"name":"angular"
+			}
+		 ],
+"id": "ObjectId"
+}
+```
