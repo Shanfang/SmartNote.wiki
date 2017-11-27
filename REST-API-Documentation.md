@@ -65,9 +65,18 @@ Method: ```POST```
 ##### Example
 ```
 {
-"user_name":"software",
 "title": ""How To Start a Blog in 2017",
-"content":"This is content!!!"
+"content":"This is content!!!",
+"date":"2017-11-07T00:43:21.919Z",
+"sourceLink":"https://www.bloggingbasics101.com/how-do-i-start-a-blog/",
+"user_name":"software",
+"tag": [
+			{
+			"user_name":"software",
+			"name":"angular"
+			}
+		 ],
+"_id": "ObjectId"
 }
 ```
 ##### Fields
@@ -76,10 +85,10 @@ Method: ```POST```
 |user_name   |User who owns the note   | String  |
 |title   | Title of the note  | String  |
 |content   | Content of the note  | String  |
-#### Response
-```Status Code: 401, 200```
-<br>If an unauthorized user is detected,  returns code 401.
-If getting info successfully, returns code 200.
+|tag   | Tag of the note  | Array  |
+|date   | Date when note is saved  | Date  |
+|sourceLink   | URL where the note is generated from  | String  |
+|id   | ID of the note  |ObjectId  |
 
 <h2 id="addnotes">Add Notes</h2>
 
